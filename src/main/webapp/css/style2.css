@@ -1,0 +1,101 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY CENTER */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+}
+
+/* WHITE GLASS BOX */
+.form-container {
+    width: 420px;
+    padding: 35px 40px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(14px);
+
+    border: 2px solid rgba(37, 99, 235, 0.35);
+
+    box-shadow: 0 12px 35px rgba(37, 99, 235, 0.20),
+                0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* TITLE INSIDE BOX */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0f172a;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* INPUTS + SELECT */
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+    border: 2px solid rgba(148, 163, 184, 0.6);
+
+    background: rgba(255, 255, 255, 0.95);
+    font-size: 15px;
+    color: #0f172a;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* FOCUS EFFECT */
+.form-container input:focus,
+.form-container select:focus {
+    border: 2px solid #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.20);
+}
+
+/* BUTTON */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(to right, #38bdf8, #2563eb);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.form-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+}
+
+/* LINK */
+.form-container a {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}

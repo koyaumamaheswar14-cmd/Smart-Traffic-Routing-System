@@ -1,0 +1,141 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+
+            /* ✅ Blue + White Gradient Background */
+            background: linear-gradient(135deg, #dbeafe, #f8fafc);
+        }
+
+        /* 🔹 NAVBAR (Blue + Glass) */
+        .navbar {
+            background: rgba(255,255,255,0.55);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(37,99,235,0.25);
+
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1d4ed8;
+        }
+
+        /* Center Welcome */
+        .welcome-center {
+            flex: 1;
+            text-align: center;
+            font-size: 32px;
+            font-weight: 800;
+            color: #1d4ed8;
+            letter-spacing: 1px;
+        }
+
+        /* Logout Button */
+        .logout {
+            text-decoration: none;
+            background: #2563eb;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 6px 16px rgba(37,99,235,0.25);
+        }
+
+        .logout:hover {
+            background: #1d4ed8;
+        }
+
+        /* 🔹 MAIN */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        /* Glass white cards */
+        .glass-box {
+            background: rgba(255,255,255,0.70);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(37,99,235,0.18);
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(15,23,42,0.08);
+        }
+
+        /* Header card */
+        .header-card {
+            padding: 22px;
+            margin-bottom: 25px;
+            border-left: 6px solid #2563eb;
+        }
+
+        .header-card h2 {
+            margin: 0;
+            color: #0f172a;
+            font-size: 26px;
+        }
+
+        .header-card p {
+            margin-top: 8px;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            padding: 22px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(15,23,42,0.12);
+            border-color: rgba(37,99,235,0.35);
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 18px;
+            color: #2563eb;
+        }
+
+        .card p {
+            margin-top: 10px;
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #64748b;
+            font-size: 13px;
+        }
+        /* lock */
+          html, body {
+            width: 100%;
+            height: 100%;
+            font-family: 'Segoe UI', sans-serif;
+            overflow: hidden !important;
+            overscroll-behavior: none;
+            touch-action: none;
+        }
